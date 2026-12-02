@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://app1a.github.io/tadashi/sitemap.xml
