@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-599HV5MM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+  <!-- ここから下は元のHTMLのまま -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アプリ ダウンロード | tadashi</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#1d2733;--sub:#5b6775;--line:#dde3ea;--accent:#1f6feb;--accent2:#0b4fb3}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Yu Gothic UI","Meiryo","Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(135deg,#123a63,#1f6feb);color:#fff;padding:36px 20px 28px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header h1{margin:0 0 6px;font-size:28px;letter-spacing:.04em}
+header p{margin:0;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px;align-items:center}
+.tools input{flex:1;min-width:220px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-size:15px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px;color:var(--sub)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+h2{font-size:18px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;font-size:16px}
+.meta{font-size:12px;color:var(--sub);margin-bottom:8px}
+.card p{margin:0 0 14px;font-size:14px;color:#334;flex:1}
+.btn{display:inline-block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;padding:9px 12px;border-radius:8px;font-weight:600;font-size:14px}
+.btn:hover{background:var(--accent2)}
+.sub{display:block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none}
+.sub:hover{text-decoration:underline}
+.ext{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ext a{color:var(--accent);font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+td{padding:10px 14px;border-top:1px solid var(--line)}
+tr:first-child td{border-top:none}
+td a{color:var(--accent)}
+.note{font-size:13px;color:var(--sub);background:#fff8e1;border:1px solid #f0dfa8;border-radius:10px;padding:12px 14px;margin-top:30px}
+footer{text-align:center;color:var(--sub);font-size:12px;padding:30px 0}
+.empty{color:var(--sub);display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>アプリ ダウンロード</h1>
+<p>道路管理・KP・図面・PDF業務向けの自作ツール集（Windows用）</p>
+</div></header>
+<main class="wrap">
+<div class="tools">
+<input id="q" type="search" placeholder="アプリ名・機能で検索（例：KML、PDF、Excel）">
+<span id="tabs"></span>
+</div>
+<div id="list"></div>
+<p class="empty" id="empty">該当するアプリがありません。</p>
+
+<div class="note">
+<b>ご利用にあたって</b><br>
+・ダウンロードした .exe を実行すると、Windowsの「PCを保護しました」が出ることがあります。「詳細情報」→「実行」で起動できます。<br>
+・サイズの大きいアプリ（数百MB）は、初回起動に時間がかかる場合があります。<br>
+・ファイルはGoogleドライブから配布しています。<a href="https://drive.google.com/drive/folders/1OpDvfwstX50lENsU1Bt4pO9_kbwKLcDl" target="_blank" rel="noopener">フォルダを直接開く</a>こともできます。
+</div>
+</main>
+<footer>最終更新：<span id="upd"></span></footer>
+<script>
+const DATA={"apps": [{"cat": "kp", "name": "KP Web → KML", "file": "KP_Web_to_KML_v06-KPダウンロード/KP_Web_to_KML_v06.exe", "size": 11771346, "date": "2026-11-27", "desc": "全国道路基盤地図等DBからKPと附図区間を取得し、KML/CSVで出力します。Googleマイマップでの利用向け。", "extra": [], "id": "16C70SpUZbWlp4aeSJDtuOlqdZJAsAGiB"}, {"cat": "kp", "name": "KP1st クレンジング", "file": "kp1st_cleanser_v08.exe", "size": 31028436, "date": "2026-11-25", "desc": "個別路線データ(1st-decimal)のクレンジング、0.5km統合、KML/ZIP出力を行います。", "extra": [], "id": "1GPWROQKACOR99ulv-KkMA2y5CPH2rdwM"}, {"cat": "kp", "name": "Excel(KP座標) → KML/ZIP", "file": "xlsx_kml_zip_app_v07.exe", "size": 31028039, "date": "2026-11-27", "desc": "ExcelのKP座標からKMLを作成しZIP化。マイマップ用のアイコン色分けに対応。", "extra": [], "id": "1m1xiWay7_19TqQFhHEe8woFEkMZI1Uj2"}, {"cat": "kp", "name": "PDF図面 → KML (kp_from_pdf)", "file": "kp_from_pdf_v14-PDF図面→KML.exe", "size": 302738204, "date": "2026-11-24", "desc": "PDF図面からKP座標を読み取り、KMLを作成します。", "extra": [], "id": "1HgGGAlCisQbmGaG4i-w0YK1o9nCH277x"}, {"cat": "kp", "name": "附図PDF 一括ダウンロード", "file": "kp_pdf_downloader_v03-サイト.exe", "size": 31529970, "date": "2026-11-08", "desc": "全国道路基盤地図等DBのサイト検索経由で附図PDFを一括ダウンロードします。", "extra": [], "id": "14hsVkwI21oTo8U_KYlhz45U1eh5AkhMb"}, {"cat": "kp", "name": "DXF → KML", "file": "DXF2KML.exe", "size": 11101819, "date": "2026-06-27", "desc": "DXF図面をGoogle Earth/マイマップ用のKMLに変換します。", "extra": [], "id": "1r21JuLFOUk0nqccVtH7igaDnbgkahP9C"}, {"cat": "kp", "name": "KMLグルーピング", "file": "kml_grouping_gui_tk_v14.exe", "size": 11976792, "date": "2026-04-29", "desc": "KML内の地物をグループ(フォルダ)に整理します。", "extra": [], "id": "1q_a7YaFdb_55P3GJ7J8ntzNXX4G93hrK"}, {"cat": "kp", "name": "KML分割", "file": "KmlSplitter.exe", "size": 10998812, "date": "2026-07-24", "desc": "大きなKMLファイルを複数に分割します。", "extra": [], "id": "1aEE8oafZgVxhu0dRrUGKZzHicwS2TbYA"}, {"cat": "kp", "name": "座標変換 TKY2JGD", "file": "TKY2JGD_v07-座標変換ツール.exe", "size": 14742229, "date": "2026-05-27", "desc": "旧日本測地系 → JGD2000 の座標変換ツールです。", "extra": [], "id": "1Q9Sr_T7w83doQqI962MkGwBLCZwt4RuX"}, {"cat": "kp", "name": "XYZ座標変換", "file": "xyz_converter.exe", "size": 18045817, "date": "2026-05-26", "desc": "XYZ座標データの変換ツールです。", "extra": [], "id": "1Lxro6OeujIvs6dYhSKs6etDEJGjTL1DH"}, {"cat": "cad", "name": "CAD図面 → PDF", "file": "CAD2PDF_v02.exe", "size": 292629669, "date": "2026-11-16", "desc": "DXF/DWG/ANTのCAD図面をPDFへ一括変換。画質調整・白黒/カラー選択に対応。", "extra": [], "id": "1LosNOv2vpWAgPbZYUe5rLOll3Cz7ak4T"}, {"cat": "cad", "name": "図面 → DXF ベクター化", "file": "vectorize_dxf_v9_6_ja.exe", "size": 220572074, "date": "2026-11-06", "desc": "図面画像をベクター化してDXFに変換します(GPU対応)。", "extra": [], "id": "19TBzxuSu43HVwUIzK_-LGP5ryx6eSTpa"}, {"cat": "pdf", "name": "PDF編集ソフト", "file": "pdf_viewer_v51-PDF編集ソフト.exe", "size": 51653893, "date": "2026-11-04", "desc": "PDFの閲覧・編集ができるビューアーです。", "extra": [], "id": "1rL43L2waB2ZBoNJ0xmPmH2W-EjJQ1KCC"}, {"cat": "pdf", "name": "PDF → Excel 変換", "file": "pdf2xlsx-pdfをエクセルに変換.exe", "size": 111631289, "date": "2026-11-21", "desc": "PDFをExcelに変換。OCR・色・罫線に対応し、しおりをシート名にします。", "extra": [], "id": "11fQh3dOEcw3fWoxWTgWfpkVQCPDsgB7a"}, {"cat": "pdf", "name": "Excel → PDF 変換", "file": "excel_sheets_to_pdf_gui_v05-エクセル→PDF変換.exe", "size": 33875843, "date": "2026-11-06", "desc": "Excelブックの各シートを、シート名のPDFとして書き出します。", "extra": [], "id": "1M3pXDWPVTnd5kLll5aLZvAfGlzduBPIR"}, {"cat": "etc", "name": "ランチャー (アイコン整理)", "file": "Launch-アイコン整理/Launch_v06-アイコン整理.exe", "size": 31672903, "date": "2026-11-19", "desc": "よく使うアプリをドラッグ&ドロップで登録して起動できるデスクトップ用ランチャー。", "extra": [], "id": "1MgzVb7A-Ee04dBMgB8ZMz2JPAYnUSJfP"}, {"cat": "etc", "name": "デスクトップ整理", "file": "DesktopOrganizer_v14.exe", "size": 29932796, "date": "2026-05-09", "desc": "デスクトップのファイルやアイコンを整理します。", "extra": [], "id": "1hsjzumMr1_FhATgXitfAXQDpJgvaxtR7"}, {"cat": "etc", "name": "写真 → 動画", "file": "photo2video_v02.exe", "size": 121468082, "date": "2026-11-15", "desc": "写真フォルダからスライドショー動画を作成します。", "extra": [], "id": "1n5QkdiUBgLqCdZKaYZmjeJHrUJzIhYzA"}, {"cat": "etc", "name": "YouTube Player", "file": "youtube_player_v03.exe", "size": 21883851, "date": "2026-11-29", "desc": "URL貼り付けやキーワード検索でYouTubeを再生。続きから再生に対応。", "extra": [], "id": "1uIAHQTuLuZgYyca_-ZQ2MFFuN1w3JD3r"}, {"cat": "etc", "name": "DVD Player", "file": "DVDPlayer_v03.exe", "size": 24261917, "date": "2026-06-08", "desc": "DVD・動画ファイルを再生するメディアプレーヤーです。", "extra": [], "id": "1ihsN6E8WjiaCtskG8zL15JwEnnAivAmC"}], "old": [{"name": "PDF図面 → KML (kp_from_pdf) v05", "file": "PDF図面→KML･kp_from_pdf_v05.exe", "size": 286820471, "date": "2026-11-08", "id": "1vkT0c0oAUOeMEzzmHTdUsNyiedfU8jZ2"}, {"name": "附図PDFダウンローダー (Excel台帳版)", "file": "附図PDFダウンローダー_エクセル.exe", "size": 31517202, "date": "2026-11-08", "id": "1dHO8vKqDr490NFWbxohrlANcvoYyGr91"}]};
+// ▼ GASを「ウェブアプリ」としてデプロイしたURLを貼り付けてください
+const COUNTER_URL="https://script.google.com/macros/s/AKfycbyfu2OcvEGwOLZN2BLnMYunw0yCbuAn6Fw9pERCVZACDJs8ST6-3Y2l0dZa5VRtJyaJXQ/exec";
+let COUNTS=null;
+const cnt=id=>COUNTS?(COUNTS[id]||0):"-";
+const hasCounter=/^https:\/\/script\.google\.com\//.test(COUNTER_URL);
+function loadCounts(){
+ if(!hasCounter)return;
+ const cb="__cnt"+Date.now();
+ window[cb]=d=>{COUNTS=d||{};render();delete window[cb];s.remove()};
+ const s=document.createElement("script");s.src=COUNTER_URL+"?callback="+cb;
+ s.onerror=()=>s.remove();document.head.appendChild(s);
+}
+function hit(id){
+ if(hasCounter){new Image().src=COUNTER_URL+"?hit="+encodeURIComponent(id)+"&t="+Date.now();}
+ if(COUNTS){COUNTS[id]=(COUNTS[id]||0)+1;render();}
+}
+const CATS={all:"すべて",kp:"KP・地図(KML)",cad:"CAD・図面",pdf:"PDF・Excel",etc:"動画・その他"};
+const fmt=b=>b>=1048576?(b/1048576).toFixed(b>=1e8?0:1)+" MB":Math.max(1,Math.round(b/1024))+" KB";
+const href=id=>"https://drive.usercontent.google.com/download?id="+id+"&export=download&confirm=t";
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let cat="all";
+const tabs=document.getElementById("tabs");
+Object.entries(CATS).forEach(([k,v])=>{const b=document.createElement("button");b.className="tab"+(k==="all"?" on":"");b.textContent=v;b.onclick=()=>{cat=k;[...tabs.children].forEach(x=>x.classList.toggle("on",x===b));render()};tabs.appendChild(b)});
+document.getElementById("q").oninput=render;
+function card(a){
+ const ext=a.extra.map(e=>`<a class="sub" href="${href(e.file)}" download>＋ ${esc(e.name)}（${fmt(e.size)}）</a>`).join("");
+ const isHtml=a.file.endsWith(".html");
+ return `<div class="card"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.file.split("/").pop())}<br>${fmt(a.size)} ・ 更新 ${a.date}</div><p>${esc(a.desc)}</p><a class="btn" href="${href(a.id)}" target="_blank" rel="noopener" onclick="hit('${a.id}')">ダウンロード${hasCounter?`（${cnt(a.id)}）`:""}</a>${ext}</div>`;
+}
+function render(){
+ const q=document.getElementById("q").value.trim().toLowerCase();
+ const hit=a=>(cat==="all"||a.cat===cat)&&(!q||(a.name+a.desc+a.file).toLowerCase().includes(q));
+ let html="",n=0;
+ for(const k of ["kp","cad","pdf","etc"]){
+  const xs=DATA.apps.filter(a=>a.cat===k&&hit(a));
+  if(!xs.length)continue;n+=xs.length;
+  html+=`<h2>${CATS[k]}</h2><div class="grid">${xs.map(card).join("")}</div>`;
+ }
+ document.getElementById("list").innerHTML=html;
+ document.getElementById("empty").style.display=n?"none":"block";
+}
+document.getElementById("upd").textContent=[...DATA.apps.map(a=>a.date)].sort().pop();
+render();
+loadCounts();
+</script>
+</body>
+</html>
+
